@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Circuit Dash</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="gameCanvas" width="800" height="400"></canvas>
+
+    <div id="hud">
+      <div id="score">SCORE: 0</div>
+      <div id="highscore">BEST: 0</div>
+    </div>
+
+    <div id="start-screen" class="overlay">
+      <h1>CIRCUIT DASH</h1>
+      <p class="subtitle">Dodge the components. Survive the board.</p>
+      <p class="instructions">SPACE / TAP to jump &nbsp;•&nbsp; DOWN to slide</p>
+      <button id="start-btn">START</button>
+    </div>
+
+    <div id="gameover-screen" class="overlay hidden">
+      <h1>SHORT CIRCUIT</h1>
+      <p id="final-score">Score: 0</p>
+      <p id="new-best" class="hidden">New Best!</p>
+      <button id="retry-btn">RETRY</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
